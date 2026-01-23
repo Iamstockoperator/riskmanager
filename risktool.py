@@ -3,6 +3,7 @@ import csv
 
 def save_state(filename='risk_state.json'):
     """Save current state to JSON file"""
+    global current_risk, cumulative_pnl, actual_balance, last_loss, recovery, drawdown, previous_risk
     state = {
         'current_risk': current_risk,
         'cumulative_pnl': cumulative_pnl,
