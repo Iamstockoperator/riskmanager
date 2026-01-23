@@ -1,6 +1,6 @@
 # Risk Manager - Prop Trading Tool
 
-A dynamic risk management system designed for proprietary traders. Automatically adjusts position sizing based on losses and recovery progress to protect capital and maximize profitability.
+A dynamic risk management system designed for traders. Automatically adjusts position sizing based on losses and recovery progress to protect capital and maximize profitability.
 
 ## Features
 
@@ -144,7 +144,7 @@ Trade 3: -100 → Risk: 300.0 → 150.0 | P&L: -250 | Balance: 24750
 
 ## Author
 
-Victor Kostin - Proprietary Trader & Developer
+Victor Kostin - Trader & Developer
 
 ---
 
